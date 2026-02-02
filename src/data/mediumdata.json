@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "9D",
+    "png": "images/cards/9D.png"
+  },
+  {
+    "id": 2,
+    "name": "9H",
+    "png": "images/cards/9H.png"
+  },
+  {
+    "id": 3,
+    "name": "9S",
+    "png": "images/cards/9S.png"
+  },
+  {
+    "id": 4,
+    "name": "9C",
+    "png": "images/cards/9C.png"
+  },
+  {
+    "id": 5,
+    "name": "10D",
+    "png": "images/cards/10D.png"
+  },
+  {
+    "id": 6,
+    "name": "10H",
+    "png": "images/cards/10H.png"
+  },
+  {
+    "id": 7,
+    "name": "10S",
+    "png": "images/cards/10S.png"
+  },
+  {
+    "id": 8,
+    "name": "10C",
+    "png": "images/cards/10C.png"
+  },
+  {
+    "id": 9,
+    "name": "JD",
+    "png": "images/cards/JD.png"
+  },
+  {
+    "id": 10,
+    "name": "JH",
+    "png": "images/cards/JH.png"
+  },
+  {
+    "id": 11,
+    "name": "JS",
+    "png": "images/cards/JS.png"
+  },
+  {
+    "id": 12,
+    "name": "JC",
+    "png": "images/cards/JC.png"
+  },
+  {
+    "id": 13,
+    "name": "QD",
+    "png": "images/cards/QD.png"
+  },
+  {
+    "id": 14,
+    "name": "QH",
+    "png": "images/cards/QH.png"
+  },
+  {
+    "id": 15,
+    "name": "QS",
+    "png": "images/cards/QS.png"
+  },
+  {
+    "id": 16,
+    "name": "QC",
+    "png": "images/cards/QC.png"
+  },
+  {
+    "id": 17,
+    "name": "KD",
+    "png": "images/cards/KD.png"
+  },
+  {
+    "id": 18,
+    "name": "KH",
+    "png": "images/cards/KH.png"
+  },
+  {
+    "id": 19,
+    "name": "KS",
+    "png": "images/cards/KS.png"
+  },
+  {
+    "id": 20,
+    "name": "KC",
+    "png": "images/cards/KC.png"
+  },
+  {
+    "id": 21,
+    "name": "AD",
+    "png": "images/cards/AD.png"
+  },
+  {
+    "id": 22,
+    "name": "AH",
+    "png": "images/cards/AH.png"
+  },
+  {
+    "id": 23,
+    "name": "AS",
+    "png": "images/cards/AS.png"
+  },
+  {
+    "id": 24,
+    "name": "AC",
+    "png": "images/cards/AC.png"
+  }
+]
